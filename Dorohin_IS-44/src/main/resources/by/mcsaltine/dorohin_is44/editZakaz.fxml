@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="by.mcsaltine.dorohin_is44.EditZakazController"
+      style="-fx-padding: 20;">
+
+    <Label text="Редактирование заказа" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <Label text="Статус заказа:"/>
+    <ComboBox fx:id="statusCombo" promptText="Выберите статус"/>
+
+    <Label text="Пункт выдачи:"/>
+    <ComboBox fx:id="pvzCombo" promptText="Выберите пункт выдачи"/>
+
+    <Label text="Клиент:"/>
+    <ComboBox fx:id="clientCombo" promptText="Выберите клиента"/>
+
+    <Label text="Дата заказа:"/>
+    <DatePicker fx:id="zakazDatePicker" promptText="Выберите дату"/>
+
+    <Label text="Дата доставки:"/>
+    <DatePicker fx:id="dostavkaDatePicker" promptText="Выберите дату"/>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button fx:id="saveButton" text="Сохранить"
+                style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-cursor: hand;"/>
+        <Button fx:id="cancelButton" text="Отмена"
+                style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-cursor: hand;"/>
+    </HBox>
+
+</VBox>
